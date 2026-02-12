@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>小红书账号管理</h1>
+    
+    <div class="current-status" id="status-div">
+      当前状态: <span id="current-status">未知</span>
+    </div>
+
+    <div class="actions">
+      <input type="text" id="account-name" placeholder="输入账号备注 (如: 大号)" />
+      <button id="add-account-btn">保存当前账号</button>
+    </div>
+
+    <div class="account-list">
+      <h3>已保存账号</h3>
+      <ul id="account-ul">
+        <!-- Accounts will be listed here -->
+      </ul>
+    </div>
+    
+    <div id="message" class="message"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
